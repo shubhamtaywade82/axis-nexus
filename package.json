@@ -42,7 +42,7 @@
     ]
   },
   "dependencies": {
-    "@nemesis-oss/dhanhq-sdk": "^1.1.0",
+    "@nemesis-oss/dhanhq-sdk": "^2.1.0",
     "@nemesis-oss/ollama-sdk": "^1.26.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
