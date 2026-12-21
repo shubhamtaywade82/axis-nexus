@@ -12,22 +12,22 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "chart.js": "^4.6.2",
-    "lucide-react": "^1.81.0",
+    "chart.js": "^4.6.3",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-chartjs-2": "^5.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "oxlint": "^1.95.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
     "puppeteer": "^25.19.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4"
   }
 }
